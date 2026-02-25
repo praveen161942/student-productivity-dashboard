@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Productivity Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎓 Student Productivity Dashboard</h1>
+    <button id="themeToggle">🌙 Toggle Mode</button>
+</header>
+
+<div class="container">
+
+    <!-- Task Manager -->
+    <section class="card">
+        <h2>📋 Task Manager</h2>
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Enter task">
+            <select id="priority">
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <div class="filters">
+            <button onclick="filterTasks('all')">All</button>
+            <button onclick="filterTasks('completed')">Completed</button>
+            <button onclick="filterTasks('pending')">Pending</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </section>
+
+    <!-- Pomodoro Timer -->
+    <section class="card">
+        <h2>⏳ Pomodoro Timer</h2>
+        <div class="timer" id="timer">25:00</div>
+        <div class="timer-buttons">
+            <button onclick="startTimer()">Start</button>
+            <button onclick="pauseTimer()">Pause</button>
+            <button onclick="resetTimer()">Reset</button>
+        </div>
+    </section>
+
+    <!-- Goal Tracker -->
+    <section class="card">
+        <h2>🎯 Goal Tracker</h2>
+        <input type="text" id="goalInput" placeholder="Enter goal">
+        <button onclick="setGoal()">Set Goal</button>
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+        <p id="goalText"></p>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
